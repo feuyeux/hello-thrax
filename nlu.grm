@@ -1,0 +1,18 @@
+# Thrax Grammar for NLU (Natural Language Understanding)
+# Compatible with the original OpenFST output format
+
+export MAIN = 
+    ("播放" : "INTENT:play_media") ("周杰伦" : "SLOT:artist:周杰伦") ("的" : "<eps>") ("七里香" : "SLOT:song:七里香") |
+    ("播放" : "INTENT:play_media") ("陈奕迅" : "SLOT:artist:陈奕迅") ("的" : "<eps>") ("红豆" : "SLOT:song:红豆") |
+    ("播放" : "INTENT:play_media") ("王菲" : "SLOT:artist:王菲") ("的" : "<eps>") ("传奇" : "SLOT:song:传奇") |
+    ("播放" : "INTENT:play_media") ("林俊杰" : "SLOT:artist:林俊杰") ("的" : "<eps>") ("江南" : "SLOT:song:江南") |
+    ("播放" : "INTENT:play_media") ("邓紫棋" : "SLOT:artist:邓紫棋") ("的" : "<eps>") ("泡沫" : "SLOT:song:泡沫") |
+    ("播放" : "INTENT:play_media") ("蔡依林" : "SLOT:artist:蔡依林") ("的" : "<eps>") ("舞娘" : "SLOT:song:舞娘") |
+    ("播放" : "INTENT:play_media") ("张学友" : "SLOT:artist:张学友") ("的" : "<eps>") ("吻别" : "SLOT:song:吻别") |
+    ("播放" : "INTENT:play_media") ("许嵩" : "SLOT:artist:许嵩") ("的" : "<eps>") ("有何不可" : "SLOT:song:有何不可") |
+    ("播放" : "INTENT:play_media") ("薛之谦" : "SLOT:artist:薛之谦") ("的" : "<eps>") ("演员" : "SLOT:song:演员") |
+    ("播放" : "INTENT:play_media") ("李荣浩" : "SLOT:artist:李荣浩") ("的" : "<eps>") ("模特" : "SLOT:song:模特") |
+    ("我想听" : "INTENT:play_media") ("王菲" : "SLOT:artist:王菲") ("的" : "<eps>") ("传奇" : "SLOT:song:传奇") |
+    ("我想听" : "INTENT:play_media") ("张学友" : "SLOT:artist:张学友") ("的" : "<eps>") ("吻别" : "SLOT:song:吻别") |
+    ("播放" : "INTENT:play_media") ("江南" : "SLOT:song:江南") ("这首歌" : "SLOT:end");
+
